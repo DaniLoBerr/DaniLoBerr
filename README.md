@@ -2,47 +2,36 @@
 
 **Cloud & DevOps Engineer in training (AWS).** Software QA engineer today, learning the full cloud stack in public, one hands-on course at a time.
 
-📫 [LinkedIn](https://www.linkedin.com/in/daniloberr) · daniellopezberrocal@gmail.com · 🎯 Looking for a junior cloud, DevOps, cloud support, Linux systems or SRE role ([more below](#-what-im-looking-for))
+📫 [LinkedIn](https://www.linkedin.com/in/daniloberr) · daniellopezberrocal@gmail.com · 🗺️ [My 2027 roadmap](#roadmap-2027) · 🎯 Looking for an entry-level IT operations, application support, systems or cloud role ([more below](#-what-im-looking-for))
 
 ---
 
-## 🗺️ My roadmap: from Junior Cloud to Platform Engineer on AWS
+<a id="roadmap-2027"></a>
 
-I'm a software QA engineer moving into cloud engineering. This roadmap is how I'm doing it: a structured path that starts with the foundations of a cloud engineer and ends, phase by phase, at **Platform Engineer on AWS, with security as my specialty**.
+## 🗺️ My 2027 roadmap: Road to Junior AWS Cloud Engineer
 
-**📍 Now: Phase 1 · course 1 of 17 · [DevOps Pre-Requisite Course](https://kodekloud.com/courses/devops-pre-requisite-course)** 🔄
+I'm a software QA engineer moving into cloud engineering on AWS. This is my plan for 2027: **24 hands-on courses and 5 official certifications**, in order, from the first Linux command to a junior cloud engineer's full toolkit. Every course builds on the ones before it, and each technology goes from the basics to an official certification.
+
+**📍 Now: step 1 of 29 · [DevOps Pre-Requisite Course](https://kodekloud.com/courses/devops-pre-requisite-course)** 🔄
 
 ```text
-Phase 1 · Foundations       ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   0 / 17 courses   ← in progress
-Phase 2 · Certifications    ▱▱▱▱▱               0 / 5 certifications
-Phases 3–6                  ▱▱▱▱▱▱▱▱▱▱▱         0 / 11 certifications
+Courses          ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   0 / 24
+Certifications   ▱▱▱▱▱                      0 / 5
 ```
 
-**6 phases · 50 courses · 16 official certifications · one cloud: AWS**
+**24 courses · 5 official certifications · one cloud: AWS · target: end of 2027**
 
 ### How I'm doing it
 
-- **Foundations first, then depth.** Phase 1 covers every technology in the stack at a basic level, each course building on the previous ones. Phase 2 goes one level deeper in each, with its official certification.
-- **Hands-on.** Most of the path runs on [KodeKloud](https://kodekloud.com), where the courses come with labs in real environments. Every course I finish earns a certificate, and the official certifications prove the depth.
+- **Basics first, then depth.** First the whole stack of a cloud engineer at a basic level: Linux, networking, Git, Python, Docker, AWS, Terraform, Ansible, Kubernetes, CI/CD and monitoring. Then the next level of each one, with its official certification: AWS, Terraform, Linux, Kubernetes and Prometheus.
+- **Hands-on.** The courses run on [KodeKloud](https://kodekloud.com), with labs in real environments. Every course I finish earns a certificate, and the official certifications prove the depth.
 - **One cloud: AWS.** Depth in one provider before breadth.
-- **In the open.** Every time I finish a course, I add it to the log below with its certificate and a LinkedIn post about what I learned.
+- **Steady pace.** A few lessons every day, alongside my full-time job.
+- **In the open.** Every course and certification I finish goes into the log below, with its certificate and a LinkedIn post about what I learned.
 
-### The six phases
+### The 29 steps
 
-| Phase | Focus | Official certifications | Prepares me for |
-|---|---|---|---|
-| **1 · Foundations** 🔄 | The full stack of a cloud engineer: Linux, networking, Git, Python, Docker, AWS, Terraform, Ansible, Kubernetes, CI/CD and monitoring | — *(17 course certificates)* | Linux systems, cloud support |
-| **2 · Certifications** | The next level of each technology | AWS Solutions Architect – Associate · Terraform Associate · LFCS · CKA · Prometheus Certified Associate | **Junior AWS Cloud Engineer** |
-| **3 · Secure platform on AWS** | Kubernetes on AWS, GitOps, security in the pipeline, automating AWS | CKS · AWS DevOps Engineer – Professional | Cloud / Platform Engineer |
-| **4 · DevSecOps on AWS** | Security fundamentals, secrets, policy as code, AWS security | CompTIA Security+ · Vault Associate · Kyverno Certified Associate · AWS Security – Specialty | DevSecOps Engineer |
-| **5 · Site reliability** | SLOs, incidents, chaos engineering, tracing | OpenTelemetry Certified Associate | Site Reliability Engineer |
-| **6 · Platform** | Go, Kubernetes operators, service mesh, progressive delivery, developer portals | Istio · Argo · Backstage · Certified Cloud Native Platform Engineer | Platform Engineer |
-
-Phases 1 and 2 are about landing my first cloud role. Phases 3 to 6 are about growing from it, so what I use at work will shape them too.
-
-### Phase 1 · Foundations: the full stack of a cloud engineer
-
-| # | Course (KodeKloud) | Area | Why it's here | |
+| # | Step | Area | | |
 |---|---|---|---|---|
 | 1 | [DevOps Pre-Requisite Course](https://kodekloud.com/courses/devops-pre-requisite-course) | Foundations | The map: Linux, networking, Git, web servers, databases, YAML and JSON, and how an app gets deployed | 🔄 |
 | 2 | [Learning Linux Basics Course & Labs](https://kodekloud.com/courses/the-linux-basics-course) | Linux | Everything else runs on Linux | ⬜ |
@@ -61,100 +50,39 @@ Phases 1 and 2 are about landing my first cloud role. Phases 3 to 6 are about gr
 | 15 | [GitHub Actions](https://kodekloud.com/courses/github-actions) | CI/CD | Ties it all together: builds Docker images and deploys to Kubernetes | ⬜ |
 | 16 | [Grafana & Prometheus for Metrics-Driven Observability](https://kodekloud.com/courses/grafana-prometheus-for-metrics-driven-observability) | Monitoring | Monitoring what I've built | ⬜ |
 | 17 | [DevOps Interview Questions and Answers](https://kodekloud.com/courses/devops-interview-prep-course) | Review | Scenario-based review of the whole stack | ⬜ |
+| 18 | [AWS Solutions Architect – Associate](https://kodekloud.com/courses/aws-solutions-architect-associate-certification), with the VPC labs of [AWS Networking Fundamentals](https://kodekloud.com/courses/aws-networking-fundamentals) | AWS | Designing on AWS: the next level of everything above | ⬜ |
+| 19 | 🎓 **AWS Certified Solutions Architect – Associate** | AWS | Official certification | ⬜ |
+| 20 | [Terraform Associate](https://kodekloud.com/courses/hashicorp-certified-terraform-associate), with [Terraform Challenges](https://kodekloud.com/courses/terraform-challenges) and [AWS Workshop with Terraform](https://kodekloud.com/courses/learn-by-doing-aws-workshop-with-terraform) | Infrastructure as code | Terraform in depth, on AWS | ⬜ |
+| 21 | 🎓 **HashiCorp Certified: Terraform Associate** | Infrastructure as code | Official certification | ⬜ |
+| 22 | [Advanced Bash Scripting](https://kodekloud.com/courses/advanced-bash-scripting) | Linux | The next level of Bash, before a hands-on Linux exam | ⬜ |
+| 23 | [LFCS prep course](https://kodekloud.com/courses/linux-foundation-certified-system-administrator-lfcs), with [Linux Challenges](https://kodekloud.com/courses/linux-challenges) | Linux | Server administration: services, networking, storage and users | ⬜ |
+| 24 | 🎓 **Linux Foundation Certified System Administrator (LFCS)** | Linux | Official certification, hands-on in the terminal | ⬜ |
+| 25 | [Helm for Beginners](https://kodekloud.com/courses/helm-for-beginners) | Orchestration | The package manager of Kubernetes | ⬜ |
+| 26 | [CKA prep course](https://kodekloud.com/courses/cka-certification-course-certified-kubernetes-administrator), with the [Ultimate CKA Mock Exam Series](https://kodekloud.com/courses/ultimate-certified-kubernetes-administrator-cka-mock-exam) | Orchestration | Running and fixing Kubernetes clusters | ⬜ |
+| 27 | 🎓 **Certified Kubernetes Administrator (CKA)** | Orchestration | Official certification, hands-on in the terminal | ⬜ |
+| 28 | [Prometheus Certified Associate prep course](https://kodekloud.com/courses/prometheus-certified-associate-pca) | Monitoring | The next level of monitoring | ⬜ |
+| 29 | 🎓 **Prometheus Certified Associate (PCA)** | Monitoring | Official certification | ⬜ |
 
-### Phase 2 · The next level, with official certifications
+### After 2027
 
-| # | Step | | |
-|---|---|---|---|
-| 1 | [AWS Solutions Architect – Associate](https://kodekloud.com/courses/aws-solutions-architect-associate-certification), with the VPC labs of [AWS Networking Fundamentals](https://kodekloud.com/courses/aws-networking-fundamentals) | 🎓 **AWS Certified Solutions Architect – Associate** | ⬜ |
-| 2 | [Terraform Associate](https://kodekloud.com/courses/hashicorp-certified-terraform-associate), with [Terraform Challenges](https://kodekloud.com/courses/terraform-challenges) and [AWS Workshop with Terraform](https://kodekloud.com/courses/learn-by-doing-aws-workshop-with-terraform) | 🎓 **HashiCorp Certified: Terraform Associate** | ⬜ |
-| 3 | [Advanced Bash Scripting](https://kodekloud.com/courses/advanced-bash-scripting) | | ⬜ |
-| 4 | [LFCS prep course](https://kodekloud.com/courses/linux-foundation-certified-system-administrator-lfcs), with [Linux Challenges](https://kodekloud.com/courses/linux-challenges) | 🎓 **Linux Foundation Certified System Administrator (LFCS)** | ⬜ |
-| 5 | [Helm for Beginners](https://kodekloud.com/courses/helm-for-beginners) | | ⬜ |
-| 6 | [CKA prep course](https://kodekloud.com/courses/cka-certification-course-certified-kubernetes-administrator), with the [Ultimate CKA Mock Exam Series](https://kodekloud.com/courses/ultimate-certified-kubernetes-administrator-cka-mock-exam) | 🎓 **Certified Kubernetes Administrator (CKA)** | ⬜ |
-| 7 | [Prometheus Certified Associate prep course](https://kodekloud.com/courses/prometheus-certified-associate-pca) | 🎓 **Prometheus Certified Associate (PCA)** | ⬜ |
-
-<details>
-<summary><b>Phase 3 · Secure platform on AWS</b></summary>
-
-<br>
-
-From junior to cloud or platform engineer on AWS: Kubernetes inside AWS, deploying from Git, security at every layer, and automating AWS before its professional level.
-
-1. [AWS EKS](https://kodekloud.com/courses/aws-eks)
-2. [Kubernetes Networking Deep Dive](https://kodekloud.com/courses/kubernetes-networking)
-3. [GitOps with ArgoCD](https://kodekloud.com/courses/argocd)
-4. [Grafana Loki](https://kodekloud.com/courses/grafana-loki)
-5. [DevSecOps – Kubernetes DevOps & Security](https://kodekloud.com/courses/devsecops)
-6. [Certified Kubernetes Security Specialist prep course](https://kodekloud.com/courses/certified-kubernetes-security-specialist-cks), with the [Ultimate CKS Mock Exam Series](https://kodekloud.com/courses/ultimate-certified-kubernetes-security-specialist-cks-mock-exam-series) → 🎓 **CKS**
-7. [AWS Lambda](https://kodekloud.com/courses/aws-lambda)
-8. [Introduction to AWS Databases](https://kodekloud.com/courses/introduction-to-aws-databases)
-9. [Boto3 Essentials: Automate AWS Cloud with Python](https://www.packtpub.com/product/boto3-essentials-automate-aws-cloud-with-python-boto3/9781806384150) *(Packt)*
-10. [AWS DevOps Engineer – Professional prep course](https://kodekloud.com/courses/aws-certified-devops-engineer-professional) → 🎓 **AWS Certified DevOps Engineer – Professional**
-
-</details>
-
-<details>
-<summary><b>Phase 4 · DevSecOps on AWS</b></summary>
-
-<br>
-
-Security becomes my specialty: fundamentals, secrets, policy as code and AWS security.
-
-1. [CompTIA Security+](https://kodekloud.com/courses/comptia-security-certification) → 🎓 **CompTIA Security+**
-2. [HashiCorp Vault Associate](https://kodekloud.com/courses/hashicorp-certified-vault-associate-certification) → 🎓 **HashiCorp Certified: Vault Associate**
-3. [Kyverno Certified Associate prep course](https://kodekloud.com/courses/kyverno-certified-associate) → 🎓 **Kyverno Certified Associate (KCA)**
-4. AWS Certified Security – Specialty, prepared outside KodeKloud → 🎓 **AWS Certified Security – Specialty**
-
-</details>
-
-<details>
-<summary><b>Phase 5 · Site reliability engineering</b></summary>
-
-<br>
-
-Measuring reliability, responding to incidents, learning from them and breaking things on purpose.
-
-1. [Fundamentals of SRE](https://kodekloud.com/courses/fundamentals-of-sre)
-2. [Google's SRE books](https://sre.google/books/): *Site Reliability Engineering* and *The Site Reliability Workbook*
-3. [Chaos Engineering](https://kodekloud.com/courses/chaos-engineering)
-4. [Kubernetes Troubleshooting](https://kodekloud.com/courses/kubernetes-troubleshooting-for-application-developers)
-5. [OpenTelemetry Certified Associate prep course](https://kodekloud.com/courses/prep-course-opentelemetry-certified-associate-certification-otca) → 🎓 **OpenTelemetry Certified Associate (OTCA)**
-6. [Go](https://kodekloud.com/courses/golang)
-
-</details>
-
-<details>
-<summary><b>Phase 6 · Platform engineering</b></summary>
-
-<br>
-
-The internal platform other teams use to ship on their own.
-
-1. [Advanced Golang](https://kodekloud.com/courses/advanced-golang)
-2. [Kubernetes Operators](https://kodekloud.com/courses/kubernetes-operators)
-3. [Istio Certified Associate prep course](https://kodekloud.com/courses/istio-certified-associate) → 🎓 **Istio Certified Associate (ICA)**
-4. [Certified Argo Project Associate prep course](https://kodekloud.com/courses/certified-argo-project-associate-capa) → 🎓 **Certified Argo Project Associate (CAPA)**
-5. [Certified Backstage Associate prep course](https://kodekloud.com/courses/certified-backstage-associate-cba) → 🎓 **Certified Backstage Associate (CBA)**
-6. [Certified Cloud Native Platform Engineer prep course](https://kodekloud.com/courses/prep-course-certified-cloud-native-platform-engineer-cnpe) → 🎓 **Certified Cloud Native Platform Engineer (CNPE)**
-
-</details>
+This roadmap is about landing my first cloud role and getting good at it. From there, I'll keep growing towards platform engineering, security and site reliability on AWS, shaped by what I use at work.
 
 ### ✅ Learning log
 
 Every course and certification I finish, with its proof and what I wrote about it.
 
-| Date | Phase | Completed | Certificate | Post |
+| Date | Step | Completed | Certificate | Post |
 |---|---|---|---|---|
 | | | *First entry soon: DevOps Pre-Requisite Course* | | |
 
 ✅ done · 🔄 in progress · ⬜ next · 🎓 official certification
 
+
 ---
 
 ## 🎯 What I'm looking for
 
-**A junior cloud, DevOps, cloud support, Linux systems or SRE role inside a team, where I can learn from more experienced engineers.** I'm an EU citizen, Spanish native with C1 English, open to relocation, remote work and shift work.
+**An entry-level role in IT operations (NOC), application support, systems administration, cloud support or junior cloud engineering, inside a team where I can learn from more experienced engineers.** I'm an EU citizen, Spanish native with C1 English, open to on-site, hybrid or remote work, to relocating, and to shift work.
 
 ---
 
@@ -178,7 +106,7 @@ Every course and certification I finish, with its proof and what I wrote about i
 | **Using at work** | Linux (Ubuntu) · Git and GitHub (issues, branches, pull requests) · Chrome DevTools · Postman · REST APIs · Claude Code (AI agents, hooks) · incident triage and ticketing · risk-based testing |
 | **Hands-on outside work** | Python · Bash · Docker · Docker Compose |
 | **Studied (Harvard CS50)** | Python · C · SQL · Django · pytest · CI/CD with GitHub Actions |
-| **Learning now** | Linux administration · networking · AWS · Terraform · Ansible · Kubernetes · monitoring |
+| **Learning now** ([2027 roadmap](#roadmap-2027)) | Linux administration · networking · AWS · Terraform · Ansible · Kubernetes · monitoring |
 
 ---
 
@@ -190,7 +118,7 @@ I use AI every day, and I'm explicit about how. In what I'm still learning, I wr
 
 ## 🎓 Background
 
-- **KodeKloud** — hands-on path towards cloud engineering on AWS *(since November 2026)*
+- **KodeKloud** — [Road to Junior AWS Cloud Engineer · 2027](#roadmap-2027): 24 hands-on courses and 5 official certifications *(since November 2026)*
 - **Harvard CS50** — CS50x, CS50P (Python), CS50SQL, CS50W *(2024–2025)*
 - **Telecommunications infrastructure certificate** *(2021)*, and a one-month internship supporting a copper-to-fibre migration
 - **Higher Vocational Degree in Audiovisual Sound** *(2013)*
