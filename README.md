@@ -71,7 +71,7 @@ Every course and certification I finish, with its proof and what I wrote about i
 
 | Date | Step | Completed | Certificate | Post |
 |---|---|---|---|---|
-| Dec 6, 2026 | 1 | [DevOps Pre-Requisite Course](https://kodekloud.com/courses/devops-pre-requisite-course) | [Certificate](https://learn.kodekloud.com/certificate/b388e377-2905-4ed4-a5cc-7e1a3cc0875d) | *Coming soon* |
+| Dec 6, 2026 | 1 | [DevOps Pre-Requisite Course](https://kodekloud.com/courses/devops-pre-requisite-course) | [Certificate](https://learn.kodekloud.com/certificate/b388e377-2905-4ed4-a5cc-7e1a3cc0875d) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7535370752791928832/) |
 
 ### 🔓 Skills unlocked
 
