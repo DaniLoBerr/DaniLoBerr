@@ -12,10 +12,10 @@
 
 I'm a software QA engineer moving into cloud engineering on AWS. This is my plan for 2027: **24 hands-on courses and 5 official certifications**, in order, from the first Linux command to a junior cloud engineer's full toolkit. Every course builds on the ones before it, and each technology goes from the basics to an official certification.
 
-**📍 Now: step 1 of 29 · [DevOps Pre-Requisite Course](https://kodekloud.com/courses/devops-pre-requisite-course)** 🔄
+**📍 Now: step 2 of 29 · [Learning Linux Basics Course & Labs](https://kodekloud.com/courses/the-linux-basics-course)** 🔄
 
 ```text
-Courses          ▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   0 / 24
+Courses          ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   1 / 24
 Certifications   ▱▱▱▱▱                      0 / 5
 ```
 
@@ -33,8 +33,8 @@ Certifications   ▱▱▱▱▱                      0 / 5
 
 | # | Step | Area | | |
 |---|---|---|---|---|
-| 1 | [DevOps Pre-Requisite Course](https://kodekloud.com/courses/devops-pre-requisite-course) | Foundations | The map: Linux, networking, Git, web servers, databases, YAML and JSON, and how an app gets deployed | 🔄 |
-| 2 | [Learning Linux Basics Course & Labs](https://kodekloud.com/courses/the-linux-basics-course) | Linux | Everything else runs on Linux | ⬜ |
+| 1 | [DevOps Pre-Requisite Course](https://kodekloud.com/courses/devops-pre-requisite-course) | Foundations | The map: Linux, networking, Git, web servers, databases, YAML and JSON, and how an app gets deployed | ✅ |
+| 2 | [Learning Linux Basics Course & Labs](https://kodekloud.com/courses/the-linux-basics-course) | Linux | Everything else runs on Linux | 🔄 |
 | 3 | [Shell Scripts for Beginners](https://kodekloud.com/courses/shell-scripts-for-beginners) | Linux | Automating on Linux with Bash | ⬜ |
 | 4 | [Git for Beginners](https://kodekloud.com/courses/git-for-beginners) | Git | Version control, the base of CI/CD and GitOps | ⬜ |
 | 5 | [Python Basics](https://kodekloud.com/courses/python-basics) | Python | Scripting and automation | ⬜ |
@@ -71,7 +71,7 @@ Every course and certification I finish, with its proof and what I wrote about i
 
 | Date | Step | Completed | Certificate | Post |
 |---|---|---|---|---|
-| | | *First entry soon: DevOps Pre-Requisite Course* | | |
+| Dec 6, 2026 | 1 | [DevOps Pre-Requisite Course](https://kodekloud.com/courses/devops-pre-requisite-course) | [Certificate](https://learn.kodekloud.com/certificate/b388e377-2905-4ed4-a5cc-7e1a3cc0875d) | *Coming soon* |
 
 ### 🔓 Skills unlocked
 
@@ -79,7 +79,7 @@ What I can do so far, unlocked course by course. Every row links to the certific
 
 | Step | Unlocked | What I can do now | Proof |
 |---|---|---|---|
-| | *First unlock soon: DevOps Pre-Requisite Course* | | |
+| 1 · DevOps Pre-Requisite Course | Linux CLI · networking & DNS basics · Git · web servers · databases · SSL/TLS · YAML & JSON | Work in the Linux terminal (vi, packages, services), build and run Java, Node.js and Python apps, serve them with Apache and Tomcat, work with MySQL and MongoDB, and set up a two-tier app on one server or across two | [Certificate](https://learn.kodekloud.com/certificate/b388e377-2905-4ed4-a5cc-7e1a3cc0875d) |
 
 **Before the roadmap:** Linux (Ubuntu), Git and GitHub every day at work · Python, SQL and C from Harvard's CS50 · CI/CD with GitHub Actions (CS50W) · hands-on Docker Compose in a personal test project.
 
