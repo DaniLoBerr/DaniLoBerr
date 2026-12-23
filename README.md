@@ -1,6 +1,6 @@
 # Hi, I'm Dani 👋
 
-**Software QA Engineer and Junior Cloud/DevOps Engineer.** Learning the full cloud and DevOps stack on Azure in public, one hands-on course at a time.
+**Software QA and Cloud/DevOps Engineer.** Learning the full cloud and DevOps stack on Azure in public, one hands-on course at a time.
 
 📫 [LinkedIn](https://www.linkedin.com/in/daniloberr) · daniellopezberrocal@gmail.com · 🗺️ [My 2027 roadmap](#roadmap-2027)
 
@@ -10,7 +10,7 @@
 
 ## 🗺️ My 2027 roadmap: Azure Cloud/DevOps 2027
 
-I work as a software QA engineer and, since December 2026, also as a junior Cloud/DevOps engineer. This is my plan for 2027 to master the cloud side: **20 hands-on courses and 7 official certifications**, in order, from the Linux terminal to running a Kubernetes cluster. Every course builds on the ones before it, and the big technologies (Azure, Terraform, Kubernetes, GitHub Actions and Prometheus) end in an official certification.
+I work as a software QA engineer and, since December 2026, also in Cloud/DevOps. This is my plan for 2027 to master the cloud side: **20 hands-on courses and 7 official certifications**, in order, from the Linux terminal to running a Kubernetes cluster. Every course builds on the ones before it, and the big technologies (Azure, Terraform, Kubernetes, GitHub Actions and Prometheus) end in an official certification.
 
 **📍 Now: step 1 of 27 · [Learning Linux Basics Course & Labs](https://kodekloud.com/courses/the-linux-basics-course)** 🔄
 
@@ -90,7 +90,7 @@ This roadmap is about mastering the stack. From there, I'll keep growing towards
 
 ## 🧭 Where I'm coming from
 
-- **Today: Software QA Engineer and Junior Cloud/DevOps Engineer at Elite Sports 17** *(since January 2026; Cloud/DevOps since December 2026)*. In QA, with QA Lead responsibilities, I built the function from scratch and run it with Claude Code agents, with a human in the loop. In Cloud/DevOps, I learn on the job and help the company's main Cloud/DevOps engineer. Linux, Git and GitHub every day; security guardrails as code for the AI agents (a hook that blocks forbidden commands, with its own tests); test automation with Playwright and Hurl.
+- **Today: Software QA and Cloud/DevOps Engineer at Elite Sports 17** *(since January 2026; Cloud/DevOps since December 2026)*. In QA, with QA Lead responsibilities, I built the function from scratch and run it with Claude Code agents, with a human in the loop. In Cloud/DevOps, I learn on the job and help the company's main Cloud/DevOps engineer. Linux, Git and GitHub every day; security guardrails as code for the AI agents (a hook that blocks forbidden commands, with its own tests); test automation with Playwright and Hurl.
 - **Nearly 12 years of live sound** *(2013–2024)*: events at Rent Music, then live radio at Cadena COPE, on rotating shifts and as the first response when equipment failed on air. Higher Vocational Degree in Audiovisual Sound.
 - **Telecommunications infrastructure certificate** *(2021)*, with an internship in a copper-to-fibre migration.
 - **Starting over in software** *(2024–2026)*: at 31 I left radio because I had stopped growing there, completed Harvard's CS50 courses (CS50x, CS50P, CS50SQL, CS50W) on my own, spent six months in Cork to reach C1 English, and came back to Spain for my first software job.
