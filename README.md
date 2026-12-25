@@ -1,105 +1,69 @@
 # Hi, I'm Dani 👋
 
-**Software QA and Cloud/DevOps Engineer.** Learning the full cloud and DevOps stack on Azure in public, one hands-on course at a time.
+**AI Automation Engineer.** I built from scratch a system of AI agents that finds defects in 4 software products.
 
-📫 [LinkedIn](https://www.linkedin.com/in/daniloberr) · daniellopezberrocal@gmail.com · 🗺️ [My 2027 roadmap](#roadmap-2027)
+📫 [LinkedIn](https://www.linkedin.com/in/daniloberr) · daniellopezberrocal@gmail.com · 🗺️ [What I'm learning](#learning-path)
 
 ---
 
-<a id="roadmap-2027"></a>
+## 🤖 What I built
 
-## 🗺️ My 2027 roadmap: Azure Cloud/DevOps 2027
+At Elite Sports 17 I automate repetitive work with AI agents that check each other. The system covers web, API and Android. It's in daily use, one person runs it, and the developers confirm almost every defect it reports. The same workflow can automate processes in other departments.
 
-I work as a software QA engineer and, since December 2026, also in Cloud/DevOps. This is my plan for 2027 to master the cloud side: **21 hands-on courses and 7 official certifications**, in order, from the Linux terminal to running a Kubernetes cluster. Every course builds on the ones before it, and the big technologies (Azure, Terraform, Kubernetes, GitHub Actions and Prometheus) end in an official certification.
-
-**📍 Now: step 2 of 28 · [Learning Linux Basics Course & Labs](https://kodekloud.com/courses/the-linux-basics-course)** 🔄
-
-```text
-Courses          ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   1 / 21
-Certifications   ▱▱▱▱▱▱▱                 0 / 7
+```mermaid
+flowchart LR
+    A["🔎 One agent<br/>finds a defect"] --> B["🔁 Another reproduces it<br/>independently"]
+    B --> C["⚖️ If it's serious, a third<br/>tries to disprove it"]
+    C --> D["🙋 I decide<br/>what gets published"]
+    D --> E["📋 Developers get a<br/>GitHub issue"]
 ```
 
-**21 courses · 7 official certifications · one cloud: Azure · target: end of 2027**
+- **Generative AI:** multi-agent orchestration with Claude Code. One agent per product, another that coordinates them, and specialised subagents with their own prompts. Hooks act as guardrails, and I track token usage every week.
+- **Automated testing after every deployment:** Playwright and axe-core on the web, and Hurl on the REST APIs.
+- **Software engineering:** internal tools in Python with version control, AI code review, tests, Ruff and mypy in GitHub Actions.
 
-### How I'm doing it
+**Next in the system:** agent evaluation (evals), observability with OpenTelemetry, RAG and MCP, structured output, and the test suites in CI/CD with Docker.
 
-- **Basics first, then depth.** First what everything else stands on: Linux, networking, DNS, Bash, Git and Docker. Then Azure and Terraform, then Kubernetes and how code reaches it, and last, monitoring and running the cluster. Azure and Kubernetes each start with an entry-level certification before the deep one.
-- **Hands-on.** The courses run on [KodeKloud](https://kodekloud.com), with labs in real environments, plus two on [Microsoft Learn](https://learn.microsoft.com/en-us/training/). The official certifications prove the depth.
-- **One cloud: Azure.** It's the one I work with, and depth in one provider comes before breadth.
-- **Steady pace.** A few lessons every day, alongside my full-time job.
-- **In the open.** Every course and certification I finish goes into the log below, with its certificate.
+The code belongs to the company, so it isn't here.
 
-### The 28 steps
+---
 
-| # | Step | Area | | |
+<a id="learning-path"></a>
+
+## 🗺️ What I'm learning: AI automation
+
+Eleven courses and one official certification, in order and in my own time: low-code automation, agents, evals, MCP and RAG.
+
+**📍 Now: step 1 of 12 · [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action)** 🔄
+
+```text
+Courses          ▱▱▱▱▱▱▱▱▱▱▱   0 / 11
+Certification    ▱             0 / 1
+```
+
+| # | Step | From | What it adds | |
 |---|---|---|---|---|
-| 1 | [DevOps Pre-Requisite Course](https://kodekloud.com/courses/devops-pre-requisite-course) | Foundations | A first look at everything: Linux, networking, Git, web servers, databases, YAML and JSON, and how an app gets deployed | ✅ |
-| 2 | [Learning Linux Basics Course & Labs](https://kodekloud.com/courses/the-linux-basics-course) | Linux | Everything else runs on Linux | 🔄 |
-| 3 | [Networks and Communications](https://kodekloud.com/courses/networks-and-communications) | Networking | How two machines talk, before the cloud | ⬜ |
-| 4 | [Demystifying DNS](https://kodekloud.com/courses/demystifying-dns) | Networking | How names resolve, and how that breaks | ⬜ |
-| 5 | [Shell Scripts for Beginners](https://kodekloud.com/courses/shell-scripts-for-beginners) | Linux | Automating on Linux with Bash | ⬜ |
-| 6 | [Git for Beginners](https://kodekloud.com/courses/git-for-beginners) | Git | Version control, the base of CI/CD and GitOps | ⬜ |
-| 7 | [Docker for the Absolute Beginner](https://kodekloud.com/courses/docker-training-course-for-the-absolute-beginner) | Containers | The base of Kubernetes and CI/CD | ⬜ |
-| 8 | [Microsoft Azure Fundamentals](https://kodekloud.com/courses/az900-microsoft-azure-fundamentals) | Azure | The whole of Azure from above, before running it | ⬜ |
-| 9 | 🎓 **Microsoft Certified: Azure Fundamentals (AZ-900)** | Azure | Official certification | ⬜ |
-| 10 | [Microsoft Azure Administrator](https://kodekloud.com/courses/az-104-microsoft-azure-administrator) | Azure | Identity, networking, storage, compute and monitoring | ⬜ |
-| 11 | 🎓 **Microsoft Certified: Azure Administrator Associate (AZ-104)** | Azure | Official certification | ⬜ |
-| 12 | Azure services for applications, on [Microsoft Learn](https://learn.microsoft.com/en-us/training/) | Azure | Data, messaging, secrets and web hosting | ⬜ |
-| 13 | [Terraform Associate](https://kodekloud.com/courses/hashicorp-certified-terraform-associate), with [Terraform Challenges](https://kodekloud.com/courses/terraform-challenges) | Infrastructure as code | Building with code what I first built by hand | ⬜ |
-| 14 | 🎓 **HashiCorp Certified: Terraform Associate (004)** | Infrastructure as code | Official certification | ⬜ |
-| 15 | [Kubernetes for the Absolute Beginners](https://kodekloud.com/courses/kubernetes-for-the-absolute-beginners-hands-on-tutorial) | Orchestration | Running containers at scale | ⬜ |
-| 16 | [KCNA prep course](https://kodekloud.com/courses/kubernetes-and-cloud-native-associate-kcna) | Orchestration | The whole cloud native picture, before going deep | ⬜ |
-| 17 | 🎓 **Kubernetes and Cloud Native Associate (KCNA)** | Orchestration | Official certification | ⬜ |
-| 18 | [Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/training/paths/deploy-manage-containers-azure-kubernetes-service/), on Microsoft Learn | Orchestration | Kubernetes, managed by Azure | ⬜ |
-| 19 | [Kustomize](https://kodekloud.com/courses/kustomize) | GitOps | One set of manifests, many environments | ⬜ |
-| 20 | [GitOps with FluxCD](https://kodekloud.com/courses/gitops-with-fluxcd) | GitOps | A cluster that follows what Git says | ⬜ |
-| 21 | [GitHub Actions Certification](https://kodekloud.com/courses/github-actions-certification) | CI/CD | From the first workflow to reusable actions and runners | ⬜ |
-| 22 | 🎓 **GitHub Actions (GH-200)** | CI/CD | Official certification | ⬜ |
-| 23 | [Prometheus Certified Associate prep course](https://kodekloud.com/courses/prometheus-certified-associate-pca) | Monitoring | Seeing what's going on: metrics, queries and alerts | ⬜ |
-| 24 | 🎓 **Prometheus Certified Associate (PCA)** | Monitoring | Official certification | ⬜ |
-| 25 | [Kubernetes Autoscaling](https://kodekloud.com/courses/kubernetes-autoscaling) | Orchestration | Apps that grow and shrink with the load | ⬜ |
-| 26 | [CKA prep course](https://kodekloud.com/courses/cka-certification-course-certified-kubernetes-administrator), with the [Ultimate CKA Mock Exam Series](https://kodekloud.com/courses/ultimate-certified-kubernetes-administrator-cka-mock-exam) and [Kubernetes Challenges](https://kodekloud.com/courses/kubernetes-challenges) | Orchestration | Running and fixing Kubernetes clusters | ⬜ |
-| 27 | 🎓 **Certified Kubernetes Administrator (CKA)** | Orchestration | Official certification, hands-on in the terminal | ⬜ |
-| 28 | [Kubernetes Networking Deep Dive](https://kodekloud.com/courses/kubernetes-networking) | Networking | How traffic gets into the cluster, and how it's protected | ⬜ |
+| 1 | [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action) | Anthropic | The tool I use every day, in depth | 🔄 |
+| 2 | [n8n Essentials](https://learn.n8n.io/courses/course-v1:n8n+N8N101+2026H2/about) | n8n | First low-code workflows | ⬜ |
+| 3 | [n8n Integrations](https://learn.n8n.io/courses/course-v1:n8n+N8N102+2026H2/about) | n8n | Connecting APIs | ⬜ |
+| 4 | [n8n In Practice](https://learn.n8n.io/courses/course-v1:n8n+N8N103+2026H2/about) | n8n | Agents inside workflows, and testing them | ⬜ |
+| 5 | [Cloud flows in Power Automate](https://learn.microsoft.com/en-us/training/paths/build-optimize-cloud-flows-power-automate/) | Microsoft | Low-code automation in Microsoft 365 | ⬜ |
+| 6 | [Agent in a day](https://learn.microsoft.com/en-us/training/paths/agents-online-workshop/) | Microsoft | An agent built with Copilot Studio | ⬜ |
+| 7 | [AI Agents Fundamentals](https://kodekloud.com/courses/ai-agents-fundamentals) | KodeKloud | How agents work, in code | ⬜ |
+| 8 | Evaluating Agents With LangSmith | KodeKloud | Measuring whether an agent gets it right (evals) | ⬜ |
+| 9 | [Build an MCP server](https://academy.claude.com/courses/build-an-mcp-server) | Anthropic | Connecting agents to any API | ⬜ |
+| 10 | [Building AI Agents with Claude Agent SDK](https://kodekloud.com/courses/learn-by-doing-building-ai-agents-with-claude-agent-sdk) | KodeKloud | My own agents, in code | ⬜ |
+| 11 | [Fundamentals of RAG](https://kodekloud.com/courses/fundamentals-of-rag) | KodeKloud | Agents that search documents before they answer | ⬜ |
+| 12 | 🎓 [GitHub Certified: Agentic AI Developer (GH-600)](https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/) | GitHub | Official certification | ⬜ |
 
 ✅ done · 🔄 in progress · ⬜ next · 🎓 official certification
-
-### ✅ Learning log
-
-Every course and certification I finish, with its proof.
-
-| Date | Step | Completed | Certificate |
-|---|---|---|---|
-| Dec 6, 2026 | 1 | [DevOps Pre-Requisite Course](https://kodekloud.com/courses/devops-pre-requisite-course) | [Certificate](https://learn.kodekloud.com/certificate/b388e377-2905-4ed4-a5cc-7e1a3cc0875d) |
-
-### 🔓 Skills unlocked
-
-What I can do so far, unlocked course by course. Every row links to the certificate that backs it.
-
-| Step | Unlocked | What I can do now | Proof |
-|---|---|---|---|
-| 1 · DevOps Pre-Requisite Course | Linux CLI · networking & DNS basics · Git · web servers · databases · SSL/TLS · YAML & JSON | Work in the Linux terminal (vi, packages, services), build and run Java, Node.js and Python apps, serve them with Apache and Tomcat, work with MySQL and MongoDB, and set up a two-tier app on one server or across two | [Certificate](https://learn.kodekloud.com/certificate/b388e377-2905-4ed4-a5cc-7e1a3cc0875d) |
-
-**Before the roadmap:** Linux (Ubuntu), Git and GitHub every day at work · Python, SQL and C from Harvard's CS50 · CI/CD with GitHub Actions (CS50W) · hands-on Docker Compose in a personal test project.
-
-### After 2027
-
-This roadmap is about mastering the stack. From there, I'll keep growing towards platform engineering and security on Azure, shaped by what I use at work.
 
 ---
 
 ## 🧭 Where I'm coming from
 
-- **Today: Software QA and Cloud/DevOps Engineer at Elite Sports 17** *(since January 2026; Cloud/DevOps since December 2026)*. In QA, with QA Lead responsibilities, I built the function from scratch and run it with Claude Code agents, with a human in the loop. In Cloud/DevOps, I learn on the job and help the company's main Cloud/DevOps engineer. Linux, Git and GitHub every day; security guardrails as code for the AI agents (a hook that blocks forbidden commands, with its own tests); test automation with Playwright and Hurl.
-- **Nearly 12 years of live sound** *(2013–2024)*: events at Rent Music, then live radio at Cadena COPE, on rotating shifts and as the first response when equipment failed on air. Higher Vocational Degree in Audiovisual Sound.
-- **Telecommunications infrastructure certificate** *(2021)*, with an internship in a copper-to-fibre migration.
-- **Starting over in software** *(2024–2026)*: at 31 I left radio because I had stopped growing there, completed Harvard's CS50 courses (CS50x, CS50P, CS50SQL, CS50W) on my own, spent six months in Cork to reach C1 English, and came back to Spain for my first software job.
+- **AI Automation Engineer at Elite Sports 17** *(since January 2026)*. I built the company's quality assurance from scratch, as the automated system above.
+- **Programming background**, mostly in Python (Flask, Django, SQL and REST APIs). I completed Harvard's CS50 courses *(2024–2025)*: computer science, Python, SQL and web programming. Some of my code is here, like a [restaurant reservation app](https://github.com/DaniLoBerr/restaurant-reservation-web) and an [expense tracker API](https://github.com/DaniLoBerr/expense-tracker-api).
+- **Computer Engineering degree**, part-time, at Universitat Oberta de Catalunya *(in progress)*.
+- **Before software:** nearly ten years running the technical side of live radio at Cadena COPE.
 - **Languages:** Spanish (native) · English (C1).
-
-My whole career has been with technical equipment: sound, then telecommunications, then software. Now, the cloud.
-
----
-
-## 🤖 How I use AI
-
-I use AI every day, and I'm explicit about how. In what I'm still learning, I write the code and the AI explains and reviews. Once I can do something without help, I delegate the repetition and review it like a pull request. At work, AI agents run the tests and draft the documentation, and I verify what they report before anyone else sees it.
