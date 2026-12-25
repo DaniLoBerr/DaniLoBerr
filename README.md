@@ -8,7 +8,7 @@
 
 ## 🤖 What I built
 
-At Elite Sports 17 I automate repetitive work with AI agents that check each other. The system covers web, API and Android. It's in daily use, one person runs it, and the developers confirm almost every defect it reports. The same workflow can automate processes in other departments.
+I automate processes and repetitive work with AI agents that check each other. At Elite Sports 17, the first use case is quality assurance (QA): the system covers web, API and Android, it's in daily use, one person runs it, and the developers confirm almost every defect it reports. The same workflow can automate business processes in other departments.
 
 ```mermaid
 flowchart LR
@@ -21,6 +21,7 @@ flowchart LR
 ```
 
 - **Generative AI:** multi-agent orchestration with Claude Code. One agent per product, another that coordinates them, and specialised subagents with their own prompts. Hooks act as guardrails, and I track token usage every week.
+- **Process improvement:** I audited the QA process with data, found its bottlenecks and implemented my own improvement plan.
 - **Automated testing after every deployment:** Playwright and axe-core on the web, and Hurl on the REST APIs.
 - **Software engineering:** internal tools in Python with version control, AI code review, tests, Ruff and mypy in GitHub Actions.
 
