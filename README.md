@@ -16,6 +16,8 @@ flowchart LR
     B --> C["⚖️ If it's serious, a third<br/>tries to disprove it"]
     C --> D["🙋 I decide<br/>what gets published"]
     D --> E["📋 Developers get a<br/>GitHub issue"]
+    E ~~~ F["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
+    style F fill:none,stroke:none
 ```
 
 - **Generative AI:** multi-agent orchestration with Claude Code. One agent per product, another that coordinates them, and specialised subagents with their own prompts. Hooks act as guardrails, and I track token usage every week.
