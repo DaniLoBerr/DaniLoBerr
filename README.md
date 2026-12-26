@@ -33,33 +33,9 @@ The code belongs to the company, so it isn't here.
 
 <a id="learning-path"></a>
 
-## 🗺️ What I'm learning: AI automation
+## 🗺️ What I'm learning
 
-Eleven courses and one official certification, in order and in my own time: low-code automation, agents, evals, MCP and RAG.
-
-**📍 Now: step 1 of 12 · [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action)** 🔄
-
-```text
-Courses          ▱▱▱▱▱▱▱▱▱▱▱   0 / 11
-Certification    ▱             0 / 1
-```
-
-| # | Step | From | What it adds | |
-|---|---|---|---|---|
-| 1 | [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action) | Anthropic | The tool I use every day, in depth | 🔄 |
-| 2 | [n8n Essentials](https://learn.n8n.io/courses/course-v1:n8n+N8N101+2026H2/about) | n8n | First low-code workflows | ⬜ |
-| 3 | [n8n Integrations](https://learn.n8n.io/courses/course-v1:n8n+N8N102+2026H2/about) | n8n | Connecting APIs | ⬜ |
-| 4 | [n8n In Practice](https://learn.n8n.io/courses/course-v1:n8n+N8N103+2026H2/about) | n8n | Agents inside workflows, and testing them | ⬜ |
-| 5 | [Cloud flows in Power Automate](https://learn.microsoft.com/en-us/training/paths/build-optimize-cloud-flows-power-automate/) | Microsoft | Low-code automation in Microsoft 365 | ⬜ |
-| 6 | [Agent in a day](https://learn.microsoft.com/en-us/training/paths/agents-online-workshop/) | Microsoft | An agent built with Copilot Studio | ⬜ |
-| 7 | [AI Agents Fundamentals](https://kodekloud.com/courses/ai-agents-fundamentals) | KodeKloud | How agents work, in code | ⬜ |
-| 8 | Evaluating Agents With LangSmith | KodeKloud | Measuring whether an agent gets it right (evals) | ⬜ |
-| 9 | [Build an MCP server](https://academy.claude.com/courses/build-an-mcp-server) | Anthropic | Connecting agents to any API | ⬜ |
-| 10 | [Building AI Agents with Claude Agent SDK](https://kodekloud.com/courses/learn-by-doing-building-ai-agents-with-claude-agent-sdk) | KodeKloud | My own agents, in code | ⬜ |
-| 11 | [Fundamentals of RAG](https://kodekloud.com/courses/fundamentals-of-rag) | KodeKloud | Agents that search documents before they answer | ⬜ |
-| 12 | 🎓 [GitHub Certified: Agentic AI Developer (GH-600)](https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/) | GitHub | Official certification | ⬜ |
-
-✅ done · 🔄 in progress · ⬜ next · 🎓 official certification
+I'm going deeper into AI automation, in my own time, with **Claude Code**, the tool I use every day: getting more out of agents, hooks and custom commands.
 
 ---
 
